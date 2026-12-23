@@ -4,7 +4,7 @@
 
 ThisBuild / organization := "io.github.trysac"
 ThisBuild / version := "0.1.0"
-ThisBuild / scalaVersion := "3.9.0"
+ThisBuild / scalaVersion := "3.10.1"
 // scalafix reads the SemanticDB the compiler writes.
 ThisBuild / semanticdbEnabled := true
 
@@ -33,7 +33,7 @@ lazy val root = (project in file("."))
     ),
     javacOptions ++= Seq("--release", "21"),
     libraryDependencies ++= Seq(
-      "org.scalameta" %% "munit" % "1.3.6" % Test,
+      "org.scalameta" %% "munit" % "1.3.7" % Test,
       "org.scalameta" %% "munit-scalacheck" % "1.3.1" % Test,
       "org.apache.pekko" %% "pekko-stream" % "2.0.0",
       "org.apache.pekko" %% "pekko-stream-testkit" % "2.0.0" % Test,

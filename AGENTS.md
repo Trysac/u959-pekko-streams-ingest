@@ -36,7 +36,7 @@ of `build.sbt.lock`. It stops at the first failure.
 | `project/` | The sbt version and the build's plugins, pinned. |
 | `fabrica.json` | Install and check commands used by the factory and CI. |
 | `docs-manifest.json` | Documentation files the docs gate requires. |
-| `.github/` | CI wrapper and Dependabot configuration. |
+| `.github/` | CI wrapper. |
 
 ## Conventions
 

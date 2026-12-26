@@ -11,6 +11,5 @@
   - Criterion 6: Error code validation ('line_too_long', 'checkpoint_mismatch', 'invalid_config') and unterminated final line handling.
   - Criterion 7: Event emission (`BatchCommitted`, `RunFinished`) ensuring no sensitive data is leaked.
   - Edge Cases: Empty files, blank lines, CRLF, multi-byte UTF-8 character splitting, malformed UTF-8, and resume at EOF.
-- **TextPropertiesSuite**: Property-based tests for `Text.normalize` (idempotency, case sensitivity) and `IngestConfig.validated` (parameter bounds validation).
-- **TextSuite**: Basic unit tests for `Text.normalize` and `BlankInputException`.
+- **IngestConfigPropertiesSuite**: Property-based tests for `IngestConfig.validated` (parameter bounds).
 - **CI Conformance**: Verifies 10 GiB stream handling with bounded memory.

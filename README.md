@@ -8,7 +8,13 @@ Loading multi-gigabyte line files into a slower store with a read-everything loo
 
 ## Installation
 
-Add the dependency to your `build.sbt`:
+The artifact is not on Maven Central yet. Publish it to your local Ivy repository from the source:
+
+```bash
+git clone https://github.com/Trysac/u959-pekko-streams-ingest
+cd u959-pekko-streams-ingest
+sbt publishLocal
+```
 
 ```scala
 libraryDependencies += "io.github.trysac" %% "pekko-streams-ingest" % "0.1.0"
